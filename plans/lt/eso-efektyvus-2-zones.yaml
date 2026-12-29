@@ -8,5 +8,5 @@ calendar:
     mon-fri: night 07:00 day 23:00 night
     sat-sun: night
 rates:
-  night: 0.05687
-  day: 0.10164
+  night: 0.05808
+  day: 0.10043
