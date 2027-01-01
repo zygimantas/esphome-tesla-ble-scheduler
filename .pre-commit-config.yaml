@@ -16,21 +16,21 @@ repos:
           - --ignore-words-list=alternativ,groupe,konstant,lew,linz,modul,olt,trough,whit
         exclude: ^plans/[a-z]+/AGENTS\.md$ # research notes, full of names and links in other languages
   - repo: https://github.com/pre-commit/mirrors-clang-format
-    rev: v23.1.1
+    rev: v23.1.8
     hooks:
       - id: clang-format
         types_or: [c++]
   - repo: https://github.com/astral-sh/ruff-pre-commit
-    rev: v0.16.9
+    rev: v0.17.8
     hooks:
       - id: ruff-check
       - id: ruff-format
   - repo: https://github.com/biomejs/pre-commit
-    rev: v2.5.15
+    rev: v2.6.12
     hooks:
       - id: biome-check
   - repo: https://github.com/Mateusz-Grzelinski/actionlint-py
     rev: v1.7.12.25
     hooks:
       - id: actionlint
-        additional_dependencies: [shellcheck-py==0.11.0.1]
+        additional_dependencies: [shellcheck-py==0.12.0.1]
